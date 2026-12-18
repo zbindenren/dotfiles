@@ -3,7 +3,7 @@
 {
   "meta": {
     "name": "local-zbindenren",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Personal paths for zbindenren"
   },
   "filesystem": {
@@ -11,7 +11,9 @@
     "allow": [
       "$HOME/repos",
       // crit review state
-      "$HOME/.crit"
+      "$HOME/.crit",
+      // ask-pf doc-site clones + index (read and write)
+      "$HOME/.cache/ask-pf"
     ],
     // personal tool binaries (goreleaser, golangci-lint, ...), read-only
     "read": [
